@@ -1,7 +1,7 @@
 # BrainShare Developer's Documentation
 ## Table Of Contents
 ### Introduction:
--BrainShare is an educational social media platform with integrated AI capabilities. 
+**BrainShare is an educational social media platform with integrated AI capabilities.**
 
 
 ### Getting Started:
