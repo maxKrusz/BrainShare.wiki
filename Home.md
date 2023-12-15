@@ -1,7 +1,11 @@
 # BrainShare Developer's Documentation
 ## Table Of Contents
 ### Introduction:
-**BrainShare is an educational social media platform with integrated AI capabilities.**
+BrainShare is an educational social media application with integrated AI capabilities. This documentation aims to serve as a guide for developers and users to understand the key components and features of BrainShare, and the overall architecture and technologies used.
+#### FrontEnd:
+For the frontend of BrainShare, we utilized Thunkable as our UI design tool, which is a no-code app builder that generate React Native code while allowing developers to seamlessly integrate UI elements with functionality. 
+
+
 
 
 ### Getting Started:
