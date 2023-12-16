@@ -3,9 +3,10 @@
 ### Introduction:
 BrainShare is an educational social media application with integrated AI capabilities. This documentation aims to serve as a guide for developers and users to understand the key components and features of BrainShare, and the overall architecture and technologies used.
 #### FrontEnd:
-For the frontend of BrainShare, we utilized [Thunkable](https://docs.thunkable.com/) as our UI design tool, which is a no-code app builder that generate React Native code while allowing developers to seamlessly integrate UI elements with functionality. By utilizing block-coding, we are able to send/retrieve information to/from our backend [FireBase RTDB](https://firebase.google.com/docs), to facilitate data interchange in real time.
+For the frontend of BrainShare, we utilized [Thunkable](https://docs.thunkable.com/) as our UI design tool, which is a no-code app builder that generate React Native code while allowing developers to seamlessly integrate UI elements with functionality. By utilizing block-coding, we are able to send/retrieve information to/from our backend FireBase RTDB], to facilitate data interchange in real time.
+
 **Components of the FrontEnd**
-BrainShare's FrontEnd can be organized into several key components, "Text Input", "Send Button", "Back Button", "Incoming/Outgoing Labels".
+BrainShare's FrontEnd can be organized into several key components, "Text Input", "Send Button", "Back Button", and "Incoming/Outgoing Labels".
 
 The **Text Input** serves as the user interface element where users can compose and input text messages for their conversations. Upon pressing the Send Button, the text entered into the Text Input will be transmitted to the Firebase backend, ensuring the input is not an empty string. Notably, the vertical position (y value) of the Text Input adjusts dynamically based on the length of the messages displayed on screen.
 
@@ -14,6 +15,20 @@ The **Send Button**, when activated, transmits the content of the Text Input to 
 The **Back Button**, when clicked, facilitates navigation back to the profile screen. Similar to other elements, its vertical position adjusts dynamically based on the length of the displayed messages.
 
 The **Incoming/Outgoing Labels** serve as visual representations of received and sent messages by the current user. Emulating the appearance of speech bubbles in typical texting apps, these labels display text sourced from the Firebase backend, whether loaded in, updated, or sent. Their dynamic sizing and positioning are designed to accommodate the content they display while avoiding overlap, ensuring optimal visibility.
+
+#### BackEnd:
+For the Backend of BrainShare, we utilized [FireBase RTDB](https://firebase.google.com/docs) as our backend management tool, data from our frontend (messages, images, user info) is stored and retrieved to/from this database. We chose to utilize FireBase RTDB due to it's simplicity and schema-less design.
+
+**Components of the BackEnd**
+BrainShare's BackEnd can be organized in these key components, "Message List Initialization", "Loading Messages", "Sending Messages", and "Continuous Update Loop".
+
+The **Message List Initialization** component begins by checking the existence of message list variables within the Firebase backend directories, specifically under the paths users/<current user ID>/messages/<outgoing user ID>/message list and users/<outgoing user ID>/messages/<current user ID>/message list. If these variables are not found, the system creates the necessary lists. For users/<current user ID>/messages/<outgoing user ID>/message list, a single string element is initialized, reading "0Welcome to direct messages!" indicating an outgoing message. Similarly, for users/<outgoing user ID>/messages/<current user ID>/message list, a single string element is created as "1Welcome to direct messages!" signifying an incoming message. This proactive approach ensures the presence of essential lists and their initialization with welcoming messages if they were not initially present in the Firebase backend.
+
+The **Loading Messages** component begins by initializing a local variable, tempMessageList, by retrieving data from the Firebase cloud variable located at users/<current user ID>/messages/<outgoing user ID>/message list. Subsequently, the system processes each message within tempMessageList. For every message, the system splits it into its first character and the remaining characters. Based on the first character, labels are dynamically created: "0" designates outgoing messages, resulting in the cloning of an outgoing message label, while "1" signifies incoming messages, prompting the creation of an incoming message label. This iterative process ensures the proper representation and display of messages within the application.
+
+The **Sending Messages** component for example works when a user sends a message, they input text into the designated text input and then click the send message button. Subsequently, the application appends the string "0<desired message text>" to both the local and cloud lists (users/<current user ID>/messages/<outgoing user ID>/message list). Additionally, the string "1<desired message text>" is appended to the cloud list (users/<outgoing user ID>/messages/<current user ID>/message list). This ensures synchronization between the local and cloud representations of the conversation. As a visual feedback, an outgoing message label is cloned and displayed on the screen, positioned appropriately in the conversation flow.
+
+The **Continuous Update Loop** component uses a "Check for Updates" function which operates within a perpetual loop, executing every half second. Within this loop, it assesses whether the local variable tempMessageList differs from the cloud variable located at users/<current user ID>/messages/<outgoing user ID>/message list. In the event of inequality, updates are appended to the tempMessageList, ensuring the synchronization of messaging data between the local and cloud environments.
 
 ### Getting Started:
 
