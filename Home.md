@@ -1,8 +1,7 @@
 # BrainShare Developer's Documentation
-## Table Of Contents
-### Introduction:
+## Introduction:
 BrainShare is an educational social media application with integrated AI capabilities. This documentation aims to serve as a guide for developers and users to understand the key components and features of BrainShare, and the overall architecture and technologies used.
-#### FrontEnd:
+### FrontEnd:
 For the frontend of BrainShare, we utilized [Thunkable](https://docs.thunkable.com/) as our UI design tool, which is a no-code app builder that generate React Native code while allowing developers to seamlessly integrate UI elements with functionality. By utilizing block-coding, we are able to send/retrieve information to/from our backend FireBase RTDB], to facilitate data interchange in real time.
 
 **Components of the FrontEnd**
@@ -16,7 +15,7 @@ The **Back Button**, when clicked, facilitates navigation back to the profile sc
 
 The **Incoming/Outgoing Labels** serve as visual representations of received and sent messages by the current user. Emulating the appearance of speech bubbles in typical texting apps, these labels display text sourced from the Firebase backend, whether loaded in, updated, or sent. Their dynamic sizing and positioning are designed to accommodate the content they display while avoiding overlap, ensuring optimal visibility.
 
-#### BackEnd:
+### BackEnd:
 For the Backend of BrainShare, we utilized [FireBase RTDB](https://firebase.google.com/docs) as our backend management tool, data from our frontend (messages, images, user info) is stored and retrieved to/from this database. We chose to utilize FireBase RTDB due to it's simplicity and schema-less design.
 
 **Components of the BackEnd**
