@@ -41,7 +41,6 @@ The **Continuous Update Loop** component uses a "Check for Updates" function whi
 The **Scroll Function** is rather simple, all it does is update the position of the text input, send button, and back button. <br>
 ![image](https://github.com/maxKrusz/BrainShare/assets/98424311/1aadb36b-96b9-4b48-8c91-bd016d235c0b)
 
-### Functions:
 
 ### Full-Stack Diagram:
 
