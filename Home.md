@@ -33,21 +33,5 @@ The **Sending Messages** component for example works when a user sends a message
 
 The **Continuous Update Loop** component uses a "Check for Updates" function which operates within a perpetual loop, executing every half second. Within this loop, it assesses whether the local variable tempMessageList differs from the cloud variable located at users/<current user ID>/messages/<outgoing user ID>/message list. In the event of inequality, updates are appended to the tempMessageList, ensuring the synchronization of messaging data between the local and cloud environments.
 
-### Getting Started:
-
-### User Authentication:
-
-### Friend Management:
-
-### Messaging System:
-
-### AI Messaging Tool:
-
-### Educational Image Upload:
-
-### API Reference:
-
-### Bugs & Troubleshooting:
-
-### Version History:
+### Functions:
 
