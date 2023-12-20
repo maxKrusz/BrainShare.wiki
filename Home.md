@@ -20,7 +20,8 @@ The **Incoming/Outgoing Labels** serve as visual representations of received and
 ![Labels](https://github.com/maxKrusz/BrainShare/assets/98424311/f36aa9c9-9562-4f5f-8462-3a067516f41a)
 
 **Minor/Rest of the Components of the FrontEnd:**
-We separate the Sign In, Sign Up, Profile Screen, File Upload, UserSearch, And FriendSearch, as our more simple UI
+We separate the Sign In, Sign Up, Profile Screen, File Upload, UserSearch, And FriendSearch, as our more simple UI. These screens consists of the same text boxes, buttons as described above. The primary usage of these UI elements are to navigate to different pages. For search, we simply have a list that retrieves data from the backend.
+
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/d4917d38-cd46-49f8-ae90-18494305984c)
 
 
@@ -57,6 +58,10 @@ These are the rest of the backend components.
 **Sign Up Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/4d9d84d3-47af-4423-9418-6a7a3d1a94df)
 
+SignIn Function: Authenticates user input by sending it to Firebase, displaying errors (e.g., incorrect password or email) on an error label. Ensures the existence of user objects in Firebase's Realtime database; creates them if absent.
+
+Signup Function: Utilizes Firebase's signup function in Thunkable to process user input. Optionally stores user information on the device using variables for email and password.
+
 
 **Profile Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/6e5c1480-e8bb-45e8-80ba-3ca36bacb2ee)
@@ -65,6 +70,7 @@ These are the rest of the backend components.
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/144fd611-4761-423e-92a7-62ef5b9757f8)
 
 **File Upload Screen**
+
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/beb76987-93e2-4449-8865-95d7e0ed20c6")
 
 **Friend Management Screen**
