@@ -176,6 +176,27 @@ Retrieves the selected user ID by performing list and string operations on the u
 ### Full-Stack
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/791357a1-c2ba-4231-99b6-bffa3008da55)
 
+**Frontend: Thunkable**
+
+The frontend is built using Thunkable, a drag-and-drop app builder that enables the creation of mobile applications. The frontend consists of several screens:
+Sign-In Screen
+Sign-Up Screen
+Profile Screen
+File Upload Screen
+User Search Screen
+Friend Management Screen
+Messaging Screen
+AI Learning Screen
+
+**Backend: Firebase by Google**
+
+The backend services are provided by Firebase, Google's mobile application development platform. The application uses:
+Firebase Authentication: Manages user sign-in and sign-up.
+Firebase Realtime Database (RTDB): Stores and syncs data in real-time.
+
+**Integration with External API:**
+
+ChatGPT API: An external API, providing AI functionalities, such as chatbot services, to the application.
 
 ### Schema:
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/bf4f4f54-9417-4803-ae11-22819d921fcc)
