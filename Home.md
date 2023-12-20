@@ -46,4 +46,4 @@ The **Scroll Function** is rather simple, all it does is update the position of 
 ### Full-Stack Diagram:
 
 ### Schema:
-![image]()
+![image](https://github.com/maxKrusz/BrainShare/assets/98424311/14de2f39-4ec9-4726-9b04-22ae8c6d07a9)
