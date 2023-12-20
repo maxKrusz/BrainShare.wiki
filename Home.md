@@ -7,16 +7,16 @@ For the frontend of BrainShare, we utilized [Thunkable](https://docs.thunkable.c
 **Components of the FrontEnd**
 BrainShare's FrontEnd can be organized into several key components, "Text Input", "Send Button", "Back Button", and "Incoming/Outgoing Labels".
 
-The **Text Input** serves as the user interface element where users can compose and input text messages for their conversations. Upon pressing the Send Button, the text entered into the Text Input will be transmitted to the Firebase backend, ensuring the input is not an empty string. Notably, the vertical position (y value) of the Text Input adjusts dynamically based on the length of the messages displayed on screen.
+The **Text Input** serves as the user interface element where users can compose and input text messages for their conversations. Upon pressing the Send Button, the text entered into the Text Input will be transmitted to the Firebase backend, ensuring the input is not an empty string. Notably, the vertical position (y value) of the Text Input adjusts dynamically based on the length of the messages displayed on screen. <br>
 ![Text](https://github.com/maxKrusz/BrainShare/assets/98424311/5d7f7f27-3f6d-4e68-b4c1-5bab27bb153a)
 
-The **Send Button**, when activated, transmits the content of the Text Input to the Firebase backend, provided the input is not an empty string. Additionally, the vertical position of the Send Button dynamically adjusts based on the length of the messages currently visible on the screen.
+The **Send Button**, when activated, transmits the content of the Text Input to the Firebase backend, provided the input is not an empty string. Additionally, the vertical position of the Send Button dynamically adjusts based on the length of the messages currently visible on the screen. <br>
 ![send](https://github.com/maxKrusz/BrainShare/assets/98424311/81f360db-412a-419b-9791-69a9e1bad54a)
 
-The **Back Button**, when clicked, facilitates navigation back to the profile screen. Similar to other elements, its vertical position adjusts dynamically based on the length of the displayed messages.
+The **Back Button**, when clicked, facilitates navigation back to the profile screen. Similar to other elements, its vertical position adjusts dynamically based on the length of the displayed messages. <br>
 ![back](https://github.com/maxKrusz/BrainShare/assets/98424311/152cd67a-7f98-471f-a83d-a9f19e96ddfe)
 
-The **Incoming/Outgoing Labels** serve as visual representations of received and sent messages by the current user. Emulating the appearance of speech bubbles in typical texting apps, these labels display text sourced from the Firebase backend, whether loaded in, updated, or sent. Their dynamic sizing and positioning are designed to accommodate the content they display while avoiding overlap, ensuring optimal visibility.
+The **Incoming/Outgoing Labels** serve as visual representations of received and sent messages by the current user. Emulating the appearance of speech bubbles in typical texting apps, these labels display text sourced from the Firebase backend, whether loaded in, updated, or sent. Their dynamic sizing and positioning are designed to accommodate the content they display while avoiding overlap, ensuring optimal visibility. <br>
 ![Labels](https://github.com/maxKrusz/BrainShare/assets/98424311/f36aa9c9-9562-4f5f-8462-3a067516f41a)
 
 ### BackEnd:
