@@ -104,15 +104,73 @@ The 'SignOutButton' triggers a Firebase sign-out process, resets various app var
 
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/beb76987-93e2-4449-8865-95d7e0ed20c6")
 
+File Upload Initialization:
+When the 'File Upload' screen opens, it sets 'Image1's Picture' to a cloud variable path, which is constructed using the user ID and a 'files' directory. This indicates the location where the file will be stored or referenced in the cloud.
+
+Upload Button Functionality:
+When the 'UploadButton' is clicked, it initiates a process to select a file from the device.
+If a file is successfully chosen (not cancelled), it proceeds to upload the file.
+If there is no error, it uploads the file and retrieves a URL to the uploaded file.
+After successfully uploading the file, it sets the same cloud variable to the URL of the uploaded file.
+It also updates a value in 'fileupload' in 'Table 1' under 'Images', storing the file information in a database.
+Finally, it sets 'FileList's items to a list of values in 'fileupload', which updates a list or gallery view with the new file.
+
+Error Handling:
+If there is an error in selecting the file or the upload process, it sets labels ('Label6' or 'Label8') to display an error message.
+
+Profile Navigation:
+When the 'ProfileButton' is clicked, it navigates the user to the 'Profile Screen'.
+
 **Friend Management Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/65214fcf-1aa5-4bb0-aed1-620e168b3ae7")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/6d117798-c11c-4cd9-baaa-f5f4789e47ea")
+
+Initialization:
+When the Friend Management screen opens, it sets up variables for the previous screen, the view user, and the displayed user list.
+If in debug mode, it runs test functions; otherwise, it retrieves the user's friends and updates the displayed list.
+If the list is empty, it shows an error message.
+
+Search and Navigation:
+When the FriendSearchButton is clicked, it either tests filtering friends or applies the filter based on the search input.
+Clicking an item in the friend list triggers a view or test function, and if successful, navigates to the Profile Screen.
+A BackButton navigates to the Profile Screen, resetting the view user variable.
+
+Get Friends:
+The getFriends function populates the friend list from a cloud variable, which represents a database or backend storage.
+The filterFriends function filters this list based on the search input.
+The getViewUser function retrieves the details of a selected user, preparing to display their profile.
+
+Test Functions:
+testGetFriends, testFilterFriends, and testGetViewUser are used to validate the corresponding functionality in a controlled environment.
 
 **User Search Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/c1c0de4a-79e6-4c2f-bb4a-6a4523cfef79")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/80ae31a8-fc4a-4808-8993-f7a3514db307")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/94cc4b84-ed00-45b7-ba80-47caf222e00a")
 
+Search Initialization:
+When the User Search screen opens, it checks for debug mode. If active, it runs test functions; otherwise, it runs the actual getUsers and setUserList functions to retrieve and display user information.
+If the user list is empty, an error message is displayed.
+
+List Item Selection:
+When an item in the user list is clicked, it checks for debug mode and either tests the selection or runs getViewUser with the selected item.
+If viewUser is not null, it navigates to the Profile Screen; otherwise, an error is displayed.
+
+Search Execution:
+When the SearchButton is clicked, it checks for debug mode. If not in debug mode, it checks if the search input is empty. If not empty, it filters the user list according to the search input.
+
+Get Users:
+Retrieves user information and appends it to the user list. It constructs user details using cloud variables, pulling from a database.
+
+Filter Users:
+Filters the user list based on the search input text. It inserts matching users into the displayed user list.
+Test functions for these processes exist as well, verifying the logic without affecting live data.
+
+Get User IDs:
+Retrieves a list of user IDs and processes them to remove any unnecessary whitespace or delimiters, storing the result in an app variable. This might be used to populate a list of user IDs for further processing or display.
+
+Get Selected User IDs:
+Retrieves the selected user ID by performing list and string operations on the user ID list, extracting the necessary information for use in the application, for displaying a user's profile or other related data.
 
 
 ### Full-Stack
