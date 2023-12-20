@@ -20,6 +20,10 @@ The **Incoming/Outgoing Labels** serve as visual representations of received and
 ![Labels](https://github.com/maxKrusz/BrainShare/assets/98424311/f36aa9c9-9562-4f5f-8462-3a067516f41a)
 
 **Minor/Rest of the Components of the FrontEnd:**
+We separate the Sign In, Sign Up, Profile Screen, File Upload, UserSearch, And FriendSearch, as our more simple UI
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/d4917d38-cd46-49f8-ae90-18494305984c)
+
+
 
 ### BackEnd:
 For the Backend of BrainShare, we utilized [FireBase RTDB](https://firebase.google.com/docs) as our backend management tool, data from our frontend (messages, images, user info) is stored and retrieved to/from this database. We chose to utilize FireBase RTDB due to it's simplicity and schema-less design.
@@ -45,13 +49,27 @@ The **Scroll Function** is rather simple, all it does is update the position of 
 
 
 **Minor/Rest of the Components of the BackEnd:**
+**Sign In Screen**
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/f35d84a4-71ea-41e1-b76a-d52a61263b72)
 
-**File Upload**
+**Sign Up Screen**
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/4d9d84d3-47af-4423-9418-6a7a3d1a94df)
+
+
+**Profile Screen**
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/6e5c1480-e8bb-45e8-80ba-3ca36bacb2ee)
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/23d4d14b-5703-4c73-adce-4bc9d2484bf0)
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/15445d5f-f491-46d2-8b4c-006e70ccff84)
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/144fd611-4761-423e-92a7-62ef5b9757f8)
+
+**File Upload Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/beb76987-93e2-4449-8865-95d7e0ed20c6")
-**Friend Management**
+
+**Friend Management Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/65214fcf-1aa5-4bb0-aed1-620e168b3ae7")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/6d117798-c11c-4cd9-baaa-f5f4789e47ea")
-**User Search**
+
+**User Search Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/c1c0de4a-79e6-4c2f-bb4a-6a4523cfef79")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/80ae31a8-fc4a-4808-8993-f7a3514db307")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/94cc4b84-ed00-45b7-ba80-47caf222e00a")
