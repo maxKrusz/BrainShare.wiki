@@ -201,3 +201,29 @@ ChatGPT API: An external API, providing AI functionalities, such as chatbot serv
 ### Schema:
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/bf4f4f54-9417-4803-ae11-22819d921fcc)
 
+Top-Level Definition:
+$schema: Specifies the version of the JSON schema specification.
+type: Defines the data structure as an object.
+
+GPTKey Property:
+GPTKey: A property to store an API key or token for authentication purposes.
+
+Users Property:
+users: An object that defines user data.
+patternProperties: Uses a regular expression to match user ID keys.
+properties for each user:
+firstName: A string representing the user's first name.
+lastName: A string representing the user's last name.
+friends: An array of strings, representing user IDs of the user's friends.
+required: The fields firstName, friends, and lastName are required for each user object.
+
+Messages Property:
+messages: An object intended to store messages.
+patternProperties: Similar to users, it matches keys for individual message objects.
+Each message object has:
+current message: A string representing the most recent or current message.
+message list: An array of strings, representing a history of messages.
+required: The field message list is required within each message object.
+
+Top-Level Required Fields:
+required: At the top level of the schema, GPTKey and users are required fields.
