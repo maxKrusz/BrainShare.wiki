@@ -49,6 +49,8 @@ The **Scroll Function** is rather simple, all it does is update the position of 
 
 
 **Minor/Rest of the Components of the BackEnd:**
+These are the rest of the backend components.
+
 **Sign In Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/f35d84a4-71ea-41e1-b76a-d52a61263b72)
 
