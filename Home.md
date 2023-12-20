@@ -62,12 +62,43 @@ SignIn Function: Authenticates user input by sending it to Firebase, displaying 
 
 Signup Function: Utilizes Firebase's signup function in Thunkable to process user input. Optionally stores user information on the device using variables for email and password.
 
+Navigation:
+There is also a button (GoToLoginButton) that, when clicked, navigates the user to the Sign-In screen, 
 
 **Profile Screen**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/6e5c1480-e8bb-45e8-80ba-3ca36bacb2ee)
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/23d4d14b-5703-4c73-adce-4bc9d2484bf0)
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/15445d5f-f491-46d2-8b4c-006e70ccff84)
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/144fd611-4761-423e-92a7-62ef5b9757f8)
+
+Add Friend Functionality:
+When the 'AddFriendButton' is clicked, if the app is in debug mode, it calls testAddFriend. Otherwise, it runs addFriend.
+The addFriend function appends to the friendIdList and updates a cloud variable to indicate the friendship.
+After adding a friend, the 'AddFriendButton' becomes invisible, the 'RemoveFriendButton' becomes visible, and a message indicating the friend was added is displayed.
+
+Remove Friend Functionality:
+When the 'RemoveFriendButton' is clicked, if in debug mode, it calls testRemoveFriend. Otherwise, it runs removeFriend.
+The removeFriend function removes an item from friendIdList and updates the cloud variable to reflect the change.
+It toggles the visibility of the 'AddFriendButton' and 'RemoveFriendButton' and sets a message about the removal.
+
+Navigation:
+Clicking on 'All_ScreenButton', 'File upload button', or 'GoToLoginButton' navigates to the respective screens.
+
+Load Elements:
+When the Profile Screen opens, it runs loadElements.
+If viewUser is not null, it makes certain elements visible based on the user context (own profile vs. other user's profile).
+It also adjusts the visibility of 'AddFriendButton' and 'RemoveFriendButton' based on whether the user is in the friendIdList.
+
+Navigation:
+Depending on the previousScreen, it navigates to 'Friend management' or 'User Search'.
+There are also buttons for navigating to 'Messaging screen', 'Friend management', and 'User Search'.
+
+Profile Information:
+Functions getProfileInfo and testGetProfileInfo fetch and display the user's first and last name or set an error message if the process fails.
+The updateName and testUpdateName functions allow for updating the user's name and setting a success or failure message.
+
+Sign-Out Functionality:
+The 'SignOutButton' triggers a Firebase sign-out process, resets various app variables, and navigates back to the Sign-In Screen.
 
 **File Upload Screen**
 
