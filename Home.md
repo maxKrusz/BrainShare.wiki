@@ -43,3 +43,6 @@ The **Scroll Function** is rather simple, all it does is update the position of 
 
 ### Functions:
 
+### Full-Stack Diagram:
+
+### Schema
