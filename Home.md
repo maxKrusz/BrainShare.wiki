@@ -42,7 +42,9 @@ The **Scroll Function** is rather simple, all it does is update the position of 
 ![image](https://github.com/maxKrusz/BrainShare/assets/98424311/1aadb36b-96b9-4b48-8c91-bd016d235c0b)
 
 
-### Full-Stack Diagram:
+### Full-Stack
+![image](https://github.com/maxKrusz/BrainShare/assets/90417966/791357a1-c2ba-4231-99b6-bffa3008da55)
+
 
 ### Schema:
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/bf4f4f54-9417-4803-ae11-22819d921fcc)
