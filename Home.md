@@ -25,13 +25,37 @@ For the Backend of BrainShare, we utilized [FireBase RTDB](https://firebase.goog
 **Components of the BackEnd**
 BrainShare's BackEnd can be organized in these key components, "Message List Initialization", "Loading Messages", "Sending Messages", and "Continuous Update Loop".
 
-The **Message List Initialization** component begins by checking the existence of message list variables within the Firebase backend directories, specifically under the paths users/<current user ID>/messages/<outgoing user ID>/message list and users/<outgoing user ID>/messages/<current user ID>/message list. If these variables are not found, the system creates the necessary lists. For users/<current user ID>/messages/<outgoing user ID>/message list, a single string element is initialized, reading "0Welcome to direct messages!" indicating an outgoing message. Similarly, for users/<outgoing user ID>/messages/<current user ID>/message list, a single string element is created as "1Welcome to direct messages!" signifying an incoming message. This proactive approach ensures the presence of essential lists and their initialization with welcoming messages if they were not initially present in the Firebase backend.
+The **Message List Initialization** component begins by checking the existence of message list variables within the Firebase backend directories, specifically under the paths users/<current user ID>/messages/<outgoing user ID>/message list and users/<outgoing user ID>/messages/<current user ID>/message list. If these variables are not found, the system creates the necessary lists. For users/<current user ID>/messages/<outgoing user ID>/message list, a single string element is initialized, reading "0Welcome to direct messages!" indicating an outgoing message. Similarly, for users/<outgoing user ID>/messages/<current user ID>/message list, a single string element is created as "1Welcome to direct messages!" signifying an incoming message. This proactive approach ensures the presence of essential lists and their initialization with welcoming messages if they were not initially present in the Firebase backend. <br>
+![image](https://github.com/maxKrusz/BrainShare/assets/98424311/cc0d7b56-6902-403d-9dca-3dfa6b996c0f)
 
-The **Loading Messages** component begins by initializing a local variable, tempMessageList, by retrieving data from the Firebase cloud variable located at users/<current user ID>/messages/<outgoing user ID>/message list. Subsequently, the system processes each message within tempMessageList. For every message, the system splits it into its first character and the remaining characters. Based on the first character, labels are dynamically created: "0" designates outgoing messages, resulting in the cloning of an outgoing message label, while "1" signifies incoming messages, prompting the creation of an incoming message label. This iterative process ensures the proper representation and display of messages within the application.
 
-The **Sending Messages** component for example works when a user sends a message, they input text into the designated text input and then click the send message button. Subsequently, the application appends the string "0<desired message text>" to both the local and cloud lists (users/<current user ID>/messages/<outgoing user ID>/message list). Additionally, the string "1<desired message text>" is appended to the cloud list (users/<outgoing user ID>/messages/<current user ID>/message list). This ensures synchronization between the local and cloud representations of the conversation. As a visual feedback, an outgoing message label is cloned and displayed on the screen, positioned appropriately in the conversation flow.
+The **Loading Messages** component begins by initializing a local variable, tempMessageList, by retrieving data from the Firebase cloud variable located at users/<current user ID>/messages/<outgoing user ID>/message list. Subsequently, the system processes each message within tempMessageList. For every message, the system splits it into its first character and the remaining characters. Based on the first character, labels are dynamically created: "0" designates outgoing messages, resulting in the cloning of an outgoing message label, while "1" signifies incoming messages, prompting the creation of an incoming message label. This iterative process ensures the proper representation and display of messages within the application. <br>
+![image](https://github.com/maxKrusz/BrainShare/assets/98424311/eac7336f-48b2-4b79-be41-f0640697dfaa)
 
-The **Continuous Update Loop** component uses a "Check for Updates" function which operates within a perpetual loop, executing every half second. Within this loop, it assesses whether the local variable tempMessageList differs from the cloud variable located at users/<current user ID>/messages/<outgoing user ID>/message list. In the event of inequality, updates are appended to the tempMessageList, ensuring the synchronization of messaging data between the local and cloud environments.
+The **Sending Messages** component for example works when a user sends a message, they input text into the designated text input and then click the send message button. Subsequently, the application appends the string "0<desired message text>" to both the local and cloud lists (users/<current user ID>/messages/<outgoing user ID>/message list). Additionally, the string "1<desired message text>" is appended to the cloud list (users/<outgoing user ID>/messages/<current user ID>/message list). This ensures synchronization between the local and cloud representations of the conversation. As a visual feedback, an outgoing message label is cloned and displayed on the screen, positioned appropriately in the conversation flow. <br>
+![image](https://github.com/maxKrusz/BrainShare/assets/98424311/8f67c54a-733f-4e95-a639-6a07da1a9df6)
 
-### Functions:
+The **Continuous Update Loop** component uses a "Check for Updates" function which operates within a perpetual loop, executing every half second. Within this loop, it assesses whether the local variable tempMessageList differs from the cloud variable located at users/<current user ID>/messages/<outgoing user ID>/message list. In the event of inequality, updates are appended to the tempMessageList, ensuring the synchronization of messaging data between the local and cloud environments. <br>
+![image](https://github.com/maxKrusz/BrainShare/assets/98424311/6478e987-1fa5-4033-8e79-d44269dc721b)
+
+The **Scroll Function** is rather simple, all it does is update the position of the text input, send button, and back button. <br>
+![image](https://github.com/maxKrusz/BrainShare/assets/98424311/1aadb36b-96b9-4b48-8c91-bd016d235c0b)
+
+### Getting Started:
+
+### User Authentication:
+
+### Friend Management:
+
+### Messaging System:
+
+### AI Messaging Tool:
+
+### Educational Image Upload:
+
+### API Reference:
+
+### Bugs & Troubleshooting:
+
+### Version History:
 
