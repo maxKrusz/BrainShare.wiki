@@ -46,11 +46,12 @@ The **Scroll Function** is rather simple, all it does is update the position of 
 
 **Minor/Rest of the Components of the BackEnd:**
 
-
-
+**File Upload**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/beb76987-93e2-4449-8865-95d7e0ed20c6")
+**Friend Management**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/65214fcf-1aa5-4bb0-aed1-620e168b3ae7")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/6d117798-c11c-4cd9-baaa-f5f4789e47ea")
+**User Search**
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/c1c0de4a-79e6-4c2f-bb4a-6a4523cfef79")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/80ae31a8-fc4a-4808-8993-f7a3514db307")
 ![image](https://github.com/maxKrusz/BrainShare/assets/90417966/94cc4b84-ed00-45b7-ba80-47caf222e00a")
